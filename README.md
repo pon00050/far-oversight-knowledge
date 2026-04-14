@@ -111,6 +111,91 @@ condition — not adoption breadth.
 
 Open `knowledge/_index.md` for the Map of Content with three question-based reading paths.
 
+## Setup
+
+```bash
+git clone https://github.com/pon00050/far-oversight-knowledge.git
+cd far-oversight-knowledge
+pip install pyyaml          # only needed for the currency checker script
+```
+
+The knowledge base requires no other dependencies. Use it by opening a Claude Code session
+in the repo directory — the notes are plain markdown files Claude reads directly.
+
+```bash
+claude                      # opens Claude Code in the repo root
+```
+
+For live FAR clause text retrieval alongside this repo, install
+[ecfr-mcp](https://github.com/1102tools/ecfr-mcp) as a Claude Code MCP server. Every note
+includes a retrieval pointer (e.g. `lookup_far_clause(part=52, section="52.219-14")`) that
+works once ecfr-mcp is configured.
+
+## Example Prompts
+
+These are representative prompts for a Claude Code session with this repo in context.
+Copy, adapt to your finding, and run.
+
+---
+
+**Legal theory from a detection flag**
+```
+My pipeline flagged a vendor: extent_competed=C, same contracting_office_code, 5 awards
+in 14 months, combined value $1.8M. Walk me through the applicable FAR rule, the detection
+logic, and the FCA liability theory. Navigate the hook notes.
+```
+
+**Precise language for a finding report**
+```
+I have a passthrough finding: SDVOSB set-aside prime, subaward concentration ratio 0.71
+to a large-business subcontractee, prime contract value $2.3M. Write FCA-precise language
+for the finding summary — cite the specific FAR clause, the statutory section, and the
+detection threshold that was crossed.
+```
+
+**Amendment chain / scope creep**
+```
+I'm analyzing amendment inflation. Which USAspending fields do I need to reconstruct the
+modification chain, which action_type values must I exclude to avoid T4C false positives,
+and what is the 50% delta flag based on legally?
+```
+
+**Historical threshold for a specific fiscal year**
+```
+I'm analyzing contracts awarded in FY2021. What Simplified Acquisition Threshold applies,
+and at what clustered-award dollar value does order-splitting detection become meaningful?
+```
+
+**Certification fraud — expiration check**
+```
+A vendor's SAM.gov 8(a) expirationDate in sbaBusinessTypeList precedes the FPDS action_date
+by 4 months. What is the FCA theory, what does this signal prove vs. not prove, and what
+evidence would be needed to close the case?
+```
+
+**Field identification for a detection query**
+```
+What is the correct USAspending bulk CSV column for the set-aside program type? How do I
+join it to SAM.gov to verify the vendor held that certification at time of award, and
+what SAM.gov API field holds the expiration date?
+```
+
+**De facto sole-source screen**
+```
+I want to screen for awards coded as full competition but with only one offer received.
+What FPDS fields do I need, what repeat-pattern threshold makes the signal meaningful,
+and what legal theory attaches compared to an explicitly C-coded award?
+```
+
+**Supplement check for a DOD contract**
+```
+I have a passthrough finding on a DOD SDVOSB contract. Does DFARS modify the 50%
+self-performance requirement from base FAR 52.219-14, and how does that change the
+detection threshold?
+```
+
+---
+
 ## FAR Currency
 
 Every note includes a `far_version` field with the Federal Acquisition Circular (FAC) under
