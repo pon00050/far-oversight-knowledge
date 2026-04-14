@@ -63,9 +63,9 @@ heuristic is:
 
 > Flag contracts where cumulative B-type modification value / original award value > 0.50
 
-This 50% flag is more permissive than what Korean procurement practice uses (5%) because US
-contract modification culture is more tolerant of scope changes on complex contracts, especially
-in defense and R&D.
+This 50% flag reflects that US contract modification culture is more tolerant of scope changes
+on complex contracts than many other procurement systems, especially in defense and R&D — where
+requirements evolve and cost-reimbursement contracts are common.
 
 **Applying the heuristic:**
 1. For each `award_id_piid`, identify the base award (`modification_number` = 0 or null)

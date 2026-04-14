@@ -18,6 +18,8 @@ related:
   - "[[hook-certification-fraud]]"
   - "[[hook-passthrough]]"
   - "[[hook-kickback-indicators]]"
+  - "[[fpds-field-map]]"
+  - "[[cardinal-change-doctrine]]"
 ---
 
 # FAR Coverage Map
@@ -83,7 +85,7 @@ These Parts exist in FAR but do not generate detectable signals in FPDS/USAspend
 Find the fraud pattern type in the table above → follow the hook note link.
 
 **"I have a detection signal from FPDS. What FAR obligation does this field record?"**
-→ [[fpds-field-map]] → [[relevant context note]]
+→ [[fpds-field-map]] or [[usaspending-field-map]] → relevant domain note above
 
 **"Does the right threshold apply to this contract year?"**
 → [[threshold-history]]
