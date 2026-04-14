@@ -9,6 +9,7 @@ far_version: "FAC-2025-06"
 created: 2026-04-14
 last_verified: 2026-04-14
 related:
+  - "[[fca-doctrine]]"
   - "[[modification-reason-codes]]"
   - "[[cardinal-change-doctrine]]"
   - "[[sole-source-exceptions]]"

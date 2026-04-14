@@ -9,6 +9,7 @@ far_version: "FAC-2025-06"
 created: 2026-04-14
 last_verified: 2026-04-14
 related:
+  - "[[fca-doctrine]]"
   - "[[set-aside-programs]]"
   - "[[size-standards]]"
   - "[[certification-obligations]]"

@@ -65,6 +65,7 @@ Three entry points depending on your question:
 
 ## Integrity Requirements (FAR Part 3 + Companion Statutes)
 
+- [[fca-doctrine]] — **31 U.S.C. §§ 3729–3733: the legal framework every hook note builds toward.** Treble damages; civil penalties per claim; qui tam relator mechanics and share (15–30%); public disclosure bar; why data analytics is lead generation, not direct filing.
 - [[anti-kickback-act]] — **41 U.S.C. ch. 87 / FAR 3.502: kickback prohibition; FCA parallel civil liability.** Proxy detection signals from public data; sole-source + CO concentration as relationship flag.
 - [[procurement-integrity-act]] — **41 U.S.C. §2102 / FAR 3.104: post-employment 1-year bar at >$10M; source selection information prohibition.** 18 U.S.C. §207(c) senior official bar; detection limitations.
 
